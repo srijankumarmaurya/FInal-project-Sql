@@ -148,7 +148,7 @@ Use these to confirm your output is right after running the script.
 ## Project Structure
 
 ```
-├── university_course_management.sql   
+├── main.sql   
 └── README.md
 └── output.txt                  
 ```
